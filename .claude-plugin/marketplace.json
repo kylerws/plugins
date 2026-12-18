@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "git-skills",
+  "owner": {
+    "name": "Kyler Sakumoto"
+  },
+  "description": "Install the git-skills plugin.",
+  "plugins": [
+    {
+      "name": "git-skills",
+      "source": "./",
+      "description": "Git workflow skills. Includes rebase: bring a feature branch up to date with a target branch, with an automatic backup branch for undo."
+    }
+  ]
+}

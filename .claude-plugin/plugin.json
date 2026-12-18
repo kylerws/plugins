@@ -1,0 +1,9 @@
+{
+  "name": "git-skills",
+  "description": "Git workflow skills. Includes rebase: bring a feature branch up to date with a target branch, with an automatic backup branch for undo.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Kyler Sakumoto"
+  },
+  "keywords": ["git", "rebase", "merge", "branch"]
+}
