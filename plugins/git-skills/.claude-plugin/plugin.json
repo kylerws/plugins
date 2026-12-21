@@ -5,5 +5,7 @@
   "author": {
     "name": "Kyler Sakumoto"
   },
+  "homepage": "https://github.com/kylerws/plugins/tree/main/plugins/git-skills",
+  "repository": "https://github.com/kylerws/plugins",
   "keywords": ["git", "rebase", "merge", "branch"]
 }
