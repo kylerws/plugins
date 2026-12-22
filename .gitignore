@@ -1,0 +1,12 @@
+# Local coding-agent and editor directories (including sub-workspaces).
+.claude/
+.cursor/
+.codex/
+.agents/
+.gemini/
+.opencode/
+.continue/
+.windsurf/
+.aider/
+.vscode/
+.idea/
