@@ -1,6 +1,6 @@
-# plugins
+# kylerws/plugins
 
-A Claude Code plugin marketplace.
+Plugin marketplace for personal plugins.
 
 ## Install
 
