@@ -11,6 +11,22 @@ Add the marketplace in Claude Code, then install the plugins you want:
 /plugin install <plugin>@kylerws
 ```
 
+### Try without installing
+
+Clone the repository and load plugins for one session with `--plugin-dir`.
+
+Point it at the `plugins/` folder to load every plugin in it:
+
+```bash
+claude --plugin-dir ./plugins
+```
+
+Or name the plugins you want. The flag is repeatable:
+
+```bash
+claude --plugin-dir ./plugins/git-skills --plugin-dir ./plugins/<other>
+```
+
 ## Plugins
 
 | Plugin | Description |
