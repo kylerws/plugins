@@ -4,14 +4,26 @@ Plugin marketplace for personal plugins.
 
 ## Install
 
-Add the marketplace in Claude Code, then install the plugins you want:
+Add the marketplace in Claude Code:
 
 ```
 /plugin marketplace add kylerws/plugins
+```
+
+Install selected plugin:
+
+```
 /plugin install <plugin>@kylerws
 ```
 
-### Try without installing
+### Available Plugins
+
+| Plugin | Description |
+| --- | --- |
+| [git-skills](plugins/git-skills) | Git workflow skills. Includes a merge-based rebase with a backup branch for undo. |
+| [coding-skills](plugins/coding-skills) | Planning and execution skills. Write a plan doc with the user, decompose it into a dependency-ordered plan, then implement it with sub-agents. |
+
+## Local plugin development
 
 Clone the repository and load plugins for one session with `--plugin-dir`.
 
@@ -26,13 +38,6 @@ Or name the plugins you want. The flag is repeatable:
 ```bash
 claude --plugin-dir ./plugins/git-skills --plugin-dir ./plugins/<other>
 ```
-
-## Plugins
-
-| Plugin | Description |
-| --- | --- |
-| [git-skills](plugins/git-skills) | Git workflow skills. Includes a merge-based rebase with a backup branch for undo. |
-| [coding-skills](plugins/coding-skills) | Planning and execution skills. Write a plan doc with the user, decompose it into a dependency-ordered plan, then implement it with sub-agents. |
 
 ## Adding a plugin
 
