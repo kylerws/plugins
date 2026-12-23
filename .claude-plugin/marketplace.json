@@ -10,6 +10,11 @@
       "name": "git-skills",
       "source": "./plugins/git-skills",
       "description": "Git workflow skills. Includes rebase: bring a feature branch up to date with a target branch, with an automatic backup branch for undo."
+    },
+    {
+      "name": "coding-skills",
+      "source": "./plugins/coding-skills",
+      "description": "Skills for planning and executing code changes. Includes plan: write a plan doc with the user, decompose: turn it into per-module task lists and a dependency-ordered plan, and implement: execute that plan with one sub-agent per part."
     }
   ]
 }

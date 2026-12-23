@@ -32,6 +32,7 @@ claude --plugin-dir ./plugins/git-skills --plugin-dir ./plugins/<other>
 | Plugin | Description |
 | --- | --- |
 | [git-skills](plugins/git-skills) | Git workflow skills. Includes a merge-based rebase with a backup branch for undo. |
+| [coding-skills](plugins/coding-skills) | Planning and execution skills. Write a plan doc with the user, decompose it into a dependency-ordered plan, then implement it with sub-agents. |
 
 ## Adding a plugin
 
