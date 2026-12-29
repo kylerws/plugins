@@ -1,0 +1,11 @@
+{
+  "name": "review",
+  "description": "Code review skills. Includes multi-agent-review: review an exact diff with five focused sub-agents, and findings-report: render validated findings into one Markdown report.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Kyler Sakumoto"
+  },
+  "homepage": "https://github.com/kylerws/plugins/tree/main/plugins/review",
+  "repository": "https://github.com/kylerws/plugins",
+  "keywords": ["code-review", "multi-agent", "findings", "report"]
+}

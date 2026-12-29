@@ -15,6 +15,11 @@
       "name": "coding-skills",
       "source": "./plugins/coding-skills",
       "description": "Skills for planning and executing code changes. Includes plan: write a plan doc with the user, decompose: turn it into per-module task lists and a dependency-ordered plan, and implement: execute that plan with one sub-agent per part."
+    },
+    {
+      "name": "review",
+      "source": "./plugins/review",
+      "description": "Code review skills. Includes multi-agent-review: review an exact diff with five focused sub-agents, and findings-report: render validated findings into one Markdown report."
     }
   ]
 }

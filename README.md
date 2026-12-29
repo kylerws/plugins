@@ -22,6 +22,7 @@ Install selected plugin:
 | --- | --- |
 | [git-skills](plugins/git-skills) | Git workflow skills. Includes a merge-based rebase with a backup branch for undo. |
 | [coding-skills](plugins/coding-skills) | Planning and execution skills. Write a plan doc with the user, decompose it into a dependency-ordered plan, then implement it with sub-agents. |
+| [review](plugins/review) | Code review skills. Review an exact diff with five focused sub-agents and save the findings as one Markdown report. |
 
 ## Local plugin development
 
