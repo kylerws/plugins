@@ -88,7 +88,7 @@ All five must finish successfully before synthesis. A failed, incomplete, or evi
 - Report only observed check results if available. Do not configure or initiate unrelated CI.
 
 ## 5. Output
-- Render and save the report with the `findings-report` skill. If this runtime cannot load skills, the caller must have forwarded findings-report's Severity Scale, Categories, Rendering Rules, Output Location, and Validation Before Finishing sections plus its raw template; follow those verbatim.
+- Render and save the report with the `findings-report` skill. If this runtime cannot load skills, the caller must have forwarded findings-report's Severity Scale, Categories, Issue IDs, Rendering Rules, Output Location, and Validation Before Finishing sections plus its raw template; follow those verbatim.
 - Supply findings-report's inputs from the pinned snapshot and synthesis: repository root at the pinned head, the MR/PR URL if one was provided, review branch, base branch, actual diff base, head, areas reviewed, summary bullets, the deduplicated findings, and any genuine missing evidence.
 - Validate the report with findings-report's Validation Before Finishing checklist before returning its path.
 - Do not create other files, patches, comments, or publications.

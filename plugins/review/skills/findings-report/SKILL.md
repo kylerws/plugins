@@ -20,6 +20,7 @@ Required:
 
 Optional:
 - MR/PR URL, if one was provided.
+- Previous report of the same review, whose issue IDs must be kept (see Issue IDs).
 
 If a required input is missing, ask for it; when invoked by an automated coordinator, fail with a precise error. Never invent values.
 
@@ -44,9 +45,17 @@ The agent running this skill assigns exactly one category to every finding while
 
 Choose by root cause, not by symptom or by which reviewer reported it. When more than one fits, pick the most specific: `security` and `concurrency` take precedence over `correctness`. Category does not affect severity or ordering.
 
+## Issue IDs
+An issue ID (`ISSUE-<nn>`) names one finding for the life of the review. It is not a position. Never renumber an ID, including when findings are added, removed, or re-ordered.
+- Before assigning IDs, look for a previous report: the one the caller supplied, otherwise the latest `review-<safe-branch>-*.md` for this review branch in the output directory, at any head.
+- A finding with the same root cause as one in the previous report keeps its ID, even if its severity, category, title, or anchor changed.
+- A new finding takes the next number after `Highest issue ID` in the previous report's Scope. With no previous report, start at `ISSUE-01` in severity order.
+- A removed finding retires its ID. Leave the gap and never give the ID to another finding. A finding that returns takes its old ID if an earlier report still shows it.
+- Set Scope's `Highest issue ID` to the highest ID ever assigned in this review, including retired ones (`none` if no ID was ever assigned).
+
 ## Rendering Rules
 1. Use the raw template in `references/report-template.md`. Do not include Usage Notes or other meta-commentary in the generated report.
-2. Order findings from `P0` to `P3` and number them sequentially (`1.`, `2.`, … with IDs `ISSUE-01`, `ISSUE-02`, …). Render each finding heading as `[<severity>] ISSUE-<nn> (<category>): <title>`, for example `### 1. [P1] ISSUE-01 (security): Token logged in plaintext`.
+2. Order findings from `P0` to `P3`, and by ID within a severity. Assign IDs as described in Issue IDs; they may appear out of sequence or with gaps. Do not add a separate list number to headings. Render each finding heading as `[<severity>] ISSUE-<nn> (<category>): <title>`, for example `### [P1] ISSUE-01 (security): Token logged in plaintext`.
 3. In Scope, set "Critical correctness bugs found" to `none`, or the count plus a short summary.
 4. Validate every comment anchor against the pinned head: the path must exist and the line must be in range. Write each anchor link as the path from the report's directory to the file, then `#L<line>` (for example `../src/app.go#L42` when the report is one directory below the repository root).
 5. Write each suggested-fix snippet in the repository's actual language; omit the code block when there is no meaningful snippet.
@@ -74,9 +83,10 @@ Save exactly one report.
 - The file exists at the reported path, follows the filename pattern, is the only file created, and is not staged.
 - Every anchor link resolves from the report's directory.
 - Scope names the exact base branch, diff base commit, review branch, and head commit, and links the MR/PR when one was provided.
+- Issue IDs are unique, match the previous report for carried-over findings, and none exceeds `Highest issue ID`.
 - Every finding has a severity from the scale, exactly one category from the Categories list shown in its heading, a validated anchor, an issue description, and a suggested fix.
 - No template placeholders (`<...>`) remain, and there is no meta-commentary.
 - The no-findings and missing-evidence cases follow the Rendering Rules exactly.
 
 ## Use From Another Skill
-If the coordinator that writes the report cannot load skills itself (for example, a CODEX coding thread), the caller must forward this skill's Severity Scale, Categories, Rendering Rules, Output Location, and Validation Before Finishing sections, plus the full raw content of `references/report-template.md`, verbatim into that coordinator's prompt.
+If the coordinator that writes the report cannot load skills itself (for example, a CODEX coding thread), the caller must forward this skill's Severity Scale, Categories, Issue IDs, Rendering Rules, Output Location, and Validation Before Finishing sections, plus the full raw content of `references/report-template.md`, verbatim into that coordinator's prompt.

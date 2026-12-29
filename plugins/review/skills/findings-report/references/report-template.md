@@ -6,6 +6,7 @@
 - Compared `<base branch>` (`<base commit>`) with `<review branch>` at `<head commit>`.
 - Reviewed `<areas reviewed: production code, tests, tooling, documentation>`.
 - Findings: `<count>`.
+- Highest issue ID: `<ISSUE-nn|none>`.
 
 ## Summary
 
@@ -15,7 +16,7 @@
 
 ## Findings and Suggested Fixes
 
-### 1. [`<P0|P1|P2|P3>`] ISSUE-01 (`<correctness|security|concurrency|performance|requirements|maintainability|readability|documentation>`): `<Concise issue title>`
+### [`<P0|P1|P2|P3>`] ISSUE-`<nn>` (`<correctness|security|concurrency|performance|requirements|maintainability|readability|documentation>`): `<Concise issue title>`
 
 **Comment anchor:** [`<path>:<line>`](<path-from-report-dir>#L<line>)
 
