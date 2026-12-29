@@ -1,7 +1,7 @@
 {
   "name": "coding-skills",
   "description": "Skills for planning and executing code changes. Includes plan: write a plan doc with the user, decompose: turn it into per-module task lists and a dependency-ordered plan, and implement: execute that plan with one sub-agent per part.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "author": {
     "name": "Kyler Sakumoto"
   },
