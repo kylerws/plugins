@@ -29,6 +29,7 @@ Each fact lives in one file. Tasks are ticked in the checklist; status is kept i
 ## 1. Read the design
 
 - Fetch the design (file or URL). If several exist, ask which one is authoritative.
+- If the design is a plan doc from the `plan` skill, its header `Status` (`Draft`, `Accepted`, `In Progress`, `Done`) is that doc's own lifecycle, separate from the step states and question statuses in `implementation-plan.md`. Expect `Accepted`; if it is `Draft`, tell the user and ask whether to continue. Do not change it.
 - Read the repo documentation and rules for code changes, checks, testing and documentation.
 - Identify the design elements: components, modules, and other items affected by the design.
 - Note any gaps, contradictions or improvements and save them as open questions (step 5). Do not silently make changes to the design.
